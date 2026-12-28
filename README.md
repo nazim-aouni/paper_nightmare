@@ -11,7 +11,7 @@ Paper Nightmare simulates a venue's peer review on your own draft. Upload the pa
 
 ## Features
 
-- **Venue-specific reviews.** Forms, score scales and criteria for ICLR 2027, NeurIPS 2026 (three tracks, five paper types) and TMLR.
+- **Venue-specific reviews.** Forms, score scales and criteria for ICLR 2027, NeurIPS 2026 (three tracks, five paper types) and TMLR. Only these three venues are covered for now. More will be added over time.
 - **Three independent reviewers.** Set each one's model, background, experience and focus, or leave them on automatic.
 - **Fact-checked criticisms.** Another model tries to refute each point, and code looks for every quote in your paper.
 - **Fix list.** Duplicate points are merged, then sorted by severity or by what to do: fix the text, do new work, state a limit, make it clearer, or ignore.
@@ -66,7 +66,7 @@ paper-nightmare continue <run-id>                         # continue a stopped r
 
 You can also put the keys in a `.env` file: copy `.env.example`. With several providers, automatic mode gives each reviewer a model from a different company.
 
-**Privacy.** Papers, reviews and keys saved in the app stay in the local `data/` folder, unencrypted. Your paper goes only to the model providers you choose. The related-work search sends short keyword queries, not your text. Claude Code also adds your account email to what the model sees; use an API key to avoid this.
+**Privacy.** Papers, reviews and keys saved in the app stay in the local `data/` folder, unencrypted. Your paper goes only to the model providers you choose. The related-work search sends short keyword queries, not your text. Claude Code also adds your account email to what the model sees. Use an API key to avoid this.
 
 ## Why Paper Nightmare
 
@@ -92,7 +92,7 @@ To repeat the test, run `paper-nightmare testset fetch`, then `testset run` and 
 
 ## Add a venue
 
-Copy a file such as `venues/iclr-2027/venue.md` into a new folder and edit it. It holds the form, scales, tracks, format limits and reviewing criteria. No code is needed.
+More venues are on the way, and you can add your own. Copy a file such as `venues/iclr-2027/venue.md` into a new folder and edit it. It holds the form, scales, tracks, format limits and reviewing criteria. No code is needed.
 
 ## Development
 
