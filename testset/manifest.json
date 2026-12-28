@@ -1,0 +1,118 @@
+{
+  "venue": "iclr-2027",
+  "until": "2026-09-24",
+  "source": "https://huggingface.co/datasets/ngocquanofficial/iclr2027-submissions/resolve/main/pdfs/{first}/{id}.pdf",
+  "note": "Ten ICLR 2027 submissions whose PDF is older than the reviews. Ratings are the initial human ratings (1-4). The papers belong to their authors: they are downloaded, never redistributed.",
+  "papers": [
+    {
+      "id": "gIk1mj2Emj",
+      "title": "LiteTopK: Exploiting the Curse of Dimensionality for a Fused Indexer-TopK Kernel in Long-Context Sparse Attention",
+      "decision": "Accept",
+      "ratings": [
+        3,
+        3,
+        3
+      ],
+      "sha256": "3739ef90795eca877f2c0cbd2b94d65789bd63af99ddb3575f4d74f66f303383"
+    },
+    {
+      "id": "IeX28QeIGb",
+      "title": "Rethinking Item Response Theory for LLM Evaluation with Item-Marginalized Maximum Likelihood",
+      "decision": "Accept",
+      "ratings": [
+        3,
+        3,
+        4
+      ],
+      "sha256": "3bc3a085e2e281e17bf47b51437105c6165e1c6d1d58220b2e41252a33e948b6"
+    },
+    {
+      "id": "dNDavP9cQE",
+      "title": "Hierarchical Bayesian Membership Inference: A General Framework with Applications to Diffusion Models",
+      "decision": "Accept",
+      "ratings": [
+        2,
+        3,
+        2
+      ],
+      "sha256": "664cb37a06f7dd11a7a72129dd5f381724fe1abed11aa1830ef577b232792885"
+    },
+    {
+      "id": "YoZbmlH3ZA",
+      "title": "MIP²: Information-Preserving Projector for Molecular Large Language Models",
+      "decision": "Accept",
+      "ratings": [
+        2,
+        1,
+        2
+      ],
+      "sha256": "b4e23d9f544fbc57963f3f7eebc4e74ce4e0d50330585ff3725db4471b63bd79"
+    },
+    {
+      "id": "edIoUy5lh2",
+      "title": "Tropical Reinforcement Learning",
+      "decision": "Accept",
+      "ratings": [
+        2,
+        3,
+        2
+      ],
+      "sha256": "5125d01478031810bd4a997df1184d469eaf35173ab9d31223783dc87fea26e5"
+    },
+    {
+      "id": "ibN0Som08V",
+      "title": "Predictive Factors as Support×Operation Cells: A Strict Compositional Readout for Frozen Encoders under Controlled Interventions",
+      "decision": "Reject",
+      "ratings": [
+        4,
+        3,
+        1
+      ],
+      "sha256": "0a78efc91c2792b36b7469f09e51387129bc282f149730b4c2ac3fb020b16d74"
+    },
+    {
+      "id": "2dM9IlEf6l",
+      "title": "VQ-PACT: Learning Compositional Temporal Grammars for Text-Controlled Time Series Generation",
+      "decision": "Reject",
+      "ratings": [
+        2,
+        2,
+        2
+      ],
+      "sha256": "61cd0715302e1ef515a1001b89917ff1b1268123cd7ab12d9873ea463f3b83a1"
+    },
+    {
+      "id": "UrvqYvESBn",
+      "title": "From Physical Change to Action: Causal Attribution in World Action Models",
+      "decision": "Reject",
+      "ratings": [
+        2,
+        2,
+        2
+      ],
+      "sha256": "e004ec70afcdb920c24cf60d25299c5d57a5548b052ec33d2c3ad8eca4fab481"
+    },
+    {
+      "id": "MOqKk4uYEB",
+      "title": "Decide, Don't Decode: Turning Post-Training Language Models into Calibrated, Coherent Decision Models",
+      "decision": "Reject",
+      "ratings": [
+        1,
+        1,
+        3
+      ],
+      "sha256": "db57c08879ef34ac675731416d456ddc33a5ff873e639575f39b5491803b33f6"
+    },
+    {
+      "id": "ByJRtWTl71",
+      "title": "Binding User Approval to Individual Actions in Tool-Using Agents",
+      "decision": "Reject",
+      "ratings": [
+        2,
+        2,
+        2
+      ],
+      "sha256": "1aaf904be613d2f72a4e5e5f6616219cdd6455df484c6e3f50b395a1b64efa35"
+    }
+  ]
+}

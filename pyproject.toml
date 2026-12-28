@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "paper-nightmare"
+version = "0.1.0"
+description = "Simulates a venue's peer review on your own draft: reviews, aggregated review, meta-review, verdict and fix list."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+  "anthropic>=0.80",
+  "fastapi>=0.115",
+  "httpx>=0.27",
+  "jsonschema>=4.21",
+  "pdfplumber>=0.11",
+  "pydantic>=2.7",
+  "pypdfium2>=4.30",
+  "python-frontmatter>=1.1",
+  "python-multipart>=0.0.9",
+  "rapidfuzz>=3.9",
+  "typer>=0.12",
+  "uvicorn>=0.30",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+paper-nightmare = "paper_nightmare.cli:app"
+
+[tool.setuptools]
+packages = ["paper_nightmare"]
+
+[tool.setuptools.package-data]
+paper_nightmare = ["web/*", "models.yaml"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110

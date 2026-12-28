@@ -1,0 +1,22 @@
+# Models you can assign to a role. Prices are USD per million tokens (input, output), checked 2026-12-26.
+# strong: good enough for the automatic panel. trains: the provider may keep or use what you send.
+models:
+  - {id: "claude-code:claude-opus-5-6", label: "Claude Opus 5.6 (subscription)", company: Anthropic, strong: true, rank: 1, pdf: true, price: [4, 20], cost: subscription}
+  - {id: "claude-code:claude-sonnet-5-6", label: "Claude Sonnet 5.6 (subscription)", company: Anthropic, strong: true, rank: 2, pdf: true, price: [2, 10], cost: subscription}
+  - {id: "anthropic:claude-opus-5-6", label: "Claude Opus 5.6 (API)", company: Anthropic, strong: true, rank: 1, pdf: true, price: [4, 20], cost: paid}
+  - {id: "anthropic:claude-sonnet-5-6", label: "Claude Sonnet 5.6 (API)", company: Anthropic, strong: true, rank: 2, pdf: true, price: [2, 10], cost: paid}
+  - {id: "openai:gpt-6.3-astra", label: "GPT-6.3 Astra", company: OpenAI, strong: true, rank: 1, pdf: true, price: [8, 40], cost: paid}
+  - {id: "openai:gpt-6.2-sol", label: "GPT-6.2 Sol", company: OpenAI, strong: true, rank: 2, pdf: true, price: [2, 10], cost: paid}
+  - {id: "gemini:gemini-4-carbon", label: "Gemini 4 Carbon", company: Google, strong: true, rank: 1, pdf: true, price: [4, 20], cost: paid}
+  - {id: "gemini:gemini-4-hydrogen", label: "Gemini 4 Hydrogen (free tier)", company: Google, strong: true, rank: 2, pdf: true, price: [0, 0], cost: free, trains: true}
+  - {id: "openrouter:nvidia/nemotron-3-ultra-550b-a55b:free", label: "Nemotron 3 Ultra (free)", company: NVIDIA, strong: true, rank: 2, pdf: false, price: [0, 0], cost: free, trains: true}
+  - {id: "openrouter:z-ai/glm-5.3:free", label: "GLM 5.3 (free)", company: Z.ai, strong: true, rank: 3, pdf: false, price: [0, 0], cost: free, trains: true}
+  - {id: "ollama:qwen3.5:4b", label: "Qwen 3.5 4B (local)", company: Alibaba, strong: false, rank: 9, pdf: false, price: [0, 0], cost: free}
+
+providers:
+  claude-code: {label: "Claude subscription", setup: "Install Claude Code and run `claude` once to sign in."}
+  anthropic: {label: "Anthropic API", env: ANTHROPIC_API_KEY, setup: "https://platform.claude.com"}
+  openai: {label: "OpenAI API", env: OPENAI_API_KEY, setup: "https://platform.openai.com/api-keys"}
+  gemini: {label: "Google AI Studio", env: GEMINI_API_KEY, setup: "https://aistudio.google.com/apikey"}
+  openrouter: {label: "OpenRouter", env: OPENROUTER_API_KEY, setup: "https://openrouter.ai/settings/keys"}
+  ollama: {label: "Ollama (local)", setup: "Install Ollama and run `ollama pull qwen3.5:4b`."}
